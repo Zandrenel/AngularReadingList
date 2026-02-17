@@ -1,0 +1,29 @@
+<div class=" w-full">
+  <div class="grid grid-cols-1 w-full">
+    <div class="grid grid-cols-3 space-2 w-full">
+      @for(item of dataResource.value(); track item.title) {
+      @if( mode === 'book' ){
+      <app-book-block [book]="item" />
+      } @else {
+      <div class="m-2 bg-sky-100 w-40 h-40 flex justify-center">
+	{{ item.title }}
+      </div>
+      }
+      } @empty {
+      EMPTY
+      }
+    </div>
+
+    <div class="flex justify-center w-full">
+      @if( pageNumber() > 1 ){
+      <button (click)="decrementPage()">Dec</button>
+      }
+      <div class="bg-green m-2">
+	{{ pageNumber() }}
+      </div>
+      @if( pageNumber() < (data.length % pageSize) ){
+			  <button (click)="incrementPage()">Inc</button>
+			  }
+    </div>
+  </div>
+</div>

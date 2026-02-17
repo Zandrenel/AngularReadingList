@@ -1,3 +1,66 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import "tailwindcss";
+
+/* Base theme */
+@theme {
+    --color-primary: #FAF3E1;
+    --color-secondary: #F5E7C6;
+    --color-highlight: #FA8112;
+    --color-tertiary: #222222;
+}
+
+/* Base Light Mode */
+:root {
+  --color-primary: #FAF3E1;  /* Soft cream/yellow */
+  --color-secondary: #F5E7C6;  /* Light beige */
+  --color-highlight: #FA8112;  /* Warm orange */
+  --color-tertiary: #222222;  /* Dark charcoal */
+}
+
+/* Dark Mode Theme */
+[data-theme='dark'] {
+  --color-primary: color-mix(in srgb, #FAF3E1, #000000 40%);
+  --color-secondary: color-mix(in srgb, #F5E7C6, #000000 50%);  
+  --color-highlight: color-mix(in srgb, #FA8112, #000000 60%);  
+  --color-tertiary: #121212;
+  
+  --color-text: #E0E0E0; /* Soft white text for readability */
+  --color-background: #181818; /* Dark background */
+}
+
+
+/* Pink Mode Theme */
+[data-theme='pink'] {
+  --color-primary: #FCF8F8;
+  --color-secondary: #FBEFEF;  
+  --color-highlight: #F9DFDF;  
+  --color-tertiary: #F5AFAF;
+  
+  --color-text: #222222; /* Soft white text for readability */
+  --color-background: #181818; /* Dark background */
+}
+
+
+/* Dark Mode Theme */
+[data-theme='forest'] {
+  --color-primary: #005F02;
+  --color-secondary: #427A43;  
+  --color-highlight: #C0B87A;  
+  --color-tertiary: #F2E3BB;
+  
+  --color-text: #333333; /* Soft white text for readability */
+  --color-background: #181818; /* Dark background */
+}
+
+
+/* Dark Mode Theme */
+[data-theme='dark'] {
+  --color-primary: color-mix(in srgb, #FAF3E1, #000000 40%);
+  --color-secondary: color-mix(in srgb, #F5E7C6, #000000 50%);  
+  --color-highlight: color-mix(in srgb, #FA8112, #000000 60%);  
+  --color-tertiary: #121212;
+  
+  --color-text: #E0E0E0; /* Soft white text for readability */
+  --color-background: #181818; /* Dark background */
+}
