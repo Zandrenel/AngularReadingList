@@ -35,7 +35,7 @@ export class App {
       this.mainClasses = "col-span-6 h-screen"
     } else {
       this.asideClasses = "hidden bg-[var(--color-highlight)]"
-      this.mainClasses = "col-span-7"
+      this.mainClasses = "col-span-7 h-screen"
     }
      this.asideClosed = !this.asideClosed
   }

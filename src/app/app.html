@@ -1,10 +1,16 @@
 
 <div class="h-screen text-[var(--color-text)] bg-[var(--color-background)]">
-      <div class="fixed bg-red-500 rounded top-20 left-20" (click)="toggleAside()">TAA</div>
+  <div class="fixed bg-red-500 rounded top-20 left-10 duration-500" (click)="toggleAside()"
+       [ngClass]="{
+		  '-translate-x-30': !asideClosed,
+		  'translate-y-30': !asideClosed,
+		  '-rotate-90': !asideClosed
+		}"
+       >TAA</div>
   <div class="grid grid-cols-7 h-full w-full">
     <div [class]="getAsideClasses()">
       <div class="flex justify-center">
-	<h1 class="text-3xl font-bold underline">Filters</h1>
+	<h1 class="text-3xl font-bold underline">Filters</h1><div (click)="toggleAside()">Left</div>
       </div>
     </div>
     <div [class]="getMainClasses()">

@@ -6,7 +6,6 @@ export const routes: Routes = [
     path: '',
     canActivate: [],
     component:  BookView
-    },
-  { path: '**', redirectTo: 'error/404' }
-  
+    },  
+  { path: '**', redirectTo: 'error/404' }  
 ];
